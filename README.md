@@ -1,66 +1,119 @@
-# Body Mass Index Calculator
+# Frontend Mentor - Body Mass Index Calculator solution
 
-A responsive solution to the Frontend Mentor BMI Calculator challenge, built with React, TypeScript and Vite using the supplied Figma design and local assets.
+This is a solution to the [Body Mass Index Calculator challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/body-mass-index-calculator-brrBkfSz1T). The application is built with React, TypeScript, and Vite, following the supplied Figma design.
 
-## Features
+## Table of contents
 
-- Metric (centimeters and kilograms) and imperial (feet, inches, stones and pounds) measurements.
-- Instant BMI results, adult BMI classifications and reference weight ranges.
-- Independent inputs retained when switching measurement systems.
-- Responsive layouts for mobile, tablet and desktop.
-- Accessible native radio buttons, programmatically associated field labels, live results and validation messages.
-- Keyboard navigation, visible focus styles and forced-colors support.
-- No backend, external requests or storage of measurement data.
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [Accessibility](#accessibility)
+  - [What I learned](#what-i-learned)
+  - [AI collaboration](#ai-collaboration)
+- [Getting started](#getting-started)
+- [Testing](#testing)
+- [Deployment](#deployment)
+- [Author](#author)
 
-BMI is an adult screening measure and not a diagnosis or personal weight goal.
+## Overview
+
+### The challenge
+
+Users should be able to:
+
+- Select metric or imperial units.
+- Enter their height and weight.
+- See their BMI, adult classification, and BMI reference weight range instantly.
+- Switch measurement systems without losing their previous inputs.
+- View the optimal layout on mobile, tablet, and desktop.
+- See hover and focus states and receive accessible validation feedback.
+
+BMI is a screening measure for adults, not a medical diagnosis or a personal weight goal. All calculations run locally in the browser; measurement data is not sent to a server or saved.
+
+### Screenshot
+
+![Screenshot of the Body Mass Index Calculator application](./screenshot.png)
+
+### Links
+
+- [Frontend Mentor challenge](https://www.frontendmentor.io/challenges/body-mass-index-calculator-brrBkfSz1T)
+- [Source code](https://github.com/yehudahason/Body-Mass-Index-calculator)
+- [Live site](https://yehudahason.github.io/Body-Mass-Index-calculator/)
+
+## My process
+
+### Built with
+
+- Semantic HTML5 markup
+- CSS custom properties, Flexbox, and CSS Grid
+- Mobile-first responsive design
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vite.dev/)
+- Locally hosted Inter variable font
+- [Vitest](https://vitest.dev/) and [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
+- [Playwright](https://playwright.dev/) and [axe-core](https://github.com/dequelabs/axe-core)
+- GitHub Actions and GitHub Pages
+
+### Accessibility
+
+- Native radio buttons with keyboard arrow-key navigation.
+- Semantic fieldsets and properly associated input labels.
+- Polite live-region announcements for BMI results.
+- Accessible validation messages and invalid-field states.
+- Visible keyboard focus indicators and support for forced-colors mode.
+- Decorative images hidden from assistive technologies.
+- Responsive layouts designed to prevent horizontal overflow.
+
+### What I learned
+
+This project explores separating calculation and validation logic from React components, converting between measurement systems, handling numeric edge cases, and implementing real-time feedback.
+
+It also demonstrates how Figma measurements can be translated into responsive CSS layouts and how unit, component, and browser tests can protect both functionality and accessibility.
+
+### AI collaboration
+
+ChatGPT was used to help interpret the Figma design, implement the application, identify accessibility improvements, write tests, and configure GitHub Pages deployment. Browser test feedback was used to refine the mobile layout.
 
 ## Getting started
 
 Requires Node.js 24 (or another version supported by Vite 8) and npm.
 
-```sh
+```bash
 npm ci
 npm run dev
 ```
 
-## Testing and building
+## Testing
 
-```sh
-npm test                 # Vitest unit and component tests
-npm run test:watch       # Watch mode
-npm run typecheck        # TypeScript checks
-npm run build            # Production build in dist/
-npm run preview          # Preview the production build
+```bash
+npm test
+npm run test:watch
+npm run typecheck
+npm run build
 ```
 
-Browser tests use Playwright and axe-core:
+The Vitest suite covers BMI calculations, classifications, input validation, reference range formatting, unit switching, and accessible component behavior.
 
-```sh
+To run the browser tests:
+
+```bash
 npx playwright install chromium
 npm run test:browser
 ```
 
-These cover Figma reference geometry, responsive overflow and assets, keyboard navigation, forced colors and automated WCAG A/AA checks. Automated checks supplement, but do not replace, testing with real screen readers.
+Browser tests cover Figma reference geometry, responsive layouts, keyboard navigation, forced colors, and automated WCAG A/AA accessibility checks. Automated checks complement, rather than replace, manual testing with real screen readers.
 
 ## Deployment
 
-The GitHub Actions workflow tests and builds the project and publishes the `dist/` directory to GitHub Pages on pushes to `main`.
+The GitHub Actions workflow runs the Vitest suite and builds the application on pushes to `main`, then publishes the production `dist/` directory to GitHub Pages.
 
-Before the first deployment, open the repository's **Settings → Pages**, and choose **GitHub Actions** as the publishing source. The workflow can also be run manually from the Actions tab.
+To publish a fork, choose **GitHub Actions** under **Settings → Pages**. The workflow can also be triggered manually from the Actions tab.
 
-Expected URL: https://yehudahason.github.io/Body-Mass-Index-calculator/
+## Author
 
-## Structure
-
-- `src/bmi.ts` — pure calculation, classification, validation and formatting functions.
-- `src/components/Calculator.tsx` — accessible calculator and measurement controls.
-- `src/content.ts` — educational content and limitations.
-- `src/styles.css` — responsive layout and design tokens.
-- `public/assets/` — provided images, icons and local Inter typeface.
-
-Original challenge instructions: [README-challenge.md](README-challenge.md). The private Figma file is excluded from Git.
-
-## Credits
-
-- Design and challenge: [Frontend Mentor](https://www.frontendmentor.io).
-- Coded by [Yehuda Hason](https://github.com/yehudahason).
+- **Yehuda Hason** — [GitHub](https://github.com/yehudahason)
+- Challenge and design by [Frontend Mentor](https://www.frontendmentor.io/)
