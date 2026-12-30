@@ -166,6 +166,9 @@ strong { font-weight: 600; }
 .limitation { padding: 24px; background: white; border-radius: 16px; box-shadow: var(--shadow); }
 .limitation h3 { display: flex; align-items: center; gap: 16px; font-size: 1.25rem; line-height: 1.5; margin-bottom: 16px; }
 .limitation h3 img { flex: none; }
+.site-footer { padding: 0 24px 24px; text-align: center; font-size: .875rem; }
+.site-footer a { color: var(--blue); font-weight: 600; }
+.site-footer a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 @media (max-width: 359px) {
   .content-width, .meaning-copy { width: calc(100% - 32px); }
   .calculator { padding: 16px; }
