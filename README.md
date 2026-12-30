@@ -113,7 +113,10 @@ The GitHub Actions workflow runs the Vitest suite and builds the application on 
 
 To publish a fork, choose **GitHub Actions** under **Settings → Pages**. The workflow can also be triggered manually from the Actions tab.
 
+## Acknowledgments
+
+- Challenge and design by [Frontend Mentor](https://www.frontendmentor.io/)
+
 ## Author
 
-- **Yehuda Hason** — [GitHub](https://github.com/yehudahason)
-- Challenge and design by [Frontend Mentor](https://www.frontendmentor.io/)
+Coded by [Yehuda Hason](https://github.com/yehudahason).
